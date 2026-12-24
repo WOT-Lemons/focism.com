@@ -24,7 +24,7 @@
     <link rel="stylesheet" href="css/icomoon.css">
     <link rel="stylesheet" href="css/style.css">
   </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
+  <body data-spy="scroll" data-target="#ftco-nav .nav-item:not(.external)" data-offset="300">
 	  
 	  
     <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light site-navbar-target" id="ftco-navbar">
@@ -38,14 +38,14 @@
 	        <ul class="navbar-nav nav ml-auto">
 	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
 	          <li class="nav-item"><a href="#scripture-section" class="nav-link"><span>Scriptures</span></a></li>
-	          <li class="nav-item"><a href="https://docs.focism.com" class="nav-link"><span>Documentation</span></a></li>
+	          <li class="nav-item external"><a href="https://docs.focism.com" class="nav-link"><span>Documentation</span></a></li>
 	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
 	          <li class="nav-item"><a href="#services-section" class="nav-link"><span>Services</span></a></li>
 	        </ul>
 	      </div>
 	    </div>
 	  </nav>
-	  <section class="home-slider js-fullheight owl-carousel">
+	  <section class="home-slider js-fullheight owl-carousel" id="home-section">
       <div class="slider-item js-fullheight" style="background-image:url(images/bg_1.jpg);">
       	<div class="overlay"></div>
 	        <div class="container">
@@ -400,9 +400,6 @@
   <script src="js/aos.js"></script>
   <script src="js/jquery.animateNumber.min.js"></script>
   <script src="js/scrollax.min.js"></script>
-  <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
-  <script src="js/google-map.js"></script>
-  
   <script src="js/main.js"></script>
   <script>
     // Browsers fetch the whole 20 MB PDF even with loading="lazy", so load it only when scrolled into view.
