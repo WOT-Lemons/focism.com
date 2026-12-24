@@ -405,12 +405,13 @@
   
   <script src="js/main.js"></script>
   <script>
-    // Chrome ignores a page change in a PDF that is already open, so swap in a fresh frame.
+    // Chrome ignores a page change in a PDF that is already open, so blank the frame first.
+    // Keep the same frame: Firefox restores frames by position and could put the Bible in another one.
     $('#scripture-section nav a').on('click', function (event) {
       event.preventDefault();
-      $('iframe[name=scripture]').replaceWith(function () {
-        return $(this).clone().attr({ src: event.currentTarget.href, loading: 'eager' });
-      });
+      var frame = $('iframe[name=scripture]')[0], url = this.href;
+      $(frame).off('load').one('load', function () { frame.contentWindow.location.replace(url); });
+      frame.contentWindow.location.replace('about:blank');
     });
   </script>
     
