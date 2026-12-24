@@ -7996,11 +7996,11 @@ a.text-dark:hover, a.text-dark:focus {
 
 body {
   font-family: "Open Sans", Arial, sans-serif;
-  background: #fff;
+  background: #262424;
   font-size: 16px;
   line-height: 1.8;
   font-weight: 400;
-  color: #999999; }
+  color: #b3b3b3; }
   body.menu-show {
     overflow: hidden;
     position: fixed;
@@ -8020,7 +8020,7 @@ a {
 h1, h2, h3, h4, h5,
 .h1, .h2, .h3, .h4, .h5 {
   line-height: 1.5;
-  color: rgba(0, 0, 0, 0.9);
+  color: rgba(255, 255, 255, 0.9);
   font-weight: 400;
   font-family: "Lora", Georgia, serif; }
 
@@ -8170,7 +8170,7 @@ h1, h2, h3, h4, h5,
     left: 0;
     top: 0;
     margin-top: -130px;
-    background: #fff !important;
+    background: #1b1919 !important;
     -webkit-box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
     box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.1);
     padding: 0 15px; }
@@ -8208,14 +8208,14 @@ h1, h2, h3, h4, h5,
         margin-left: 0 !important; } }
     .ftco-navbar-light.scrolled .navbar-toggler {
       border: none;
-      color: rgba(0, 0, 0, 0.5) !important;
-      border-color: rgba(0, 0, 0, 0.5) !important;
+      color: rgba(255, 255, 255, 0.5) !important;
+      border-color: rgba(255, 255, 255, 0.5) !important;
       cursor: pointer;
       text-transform: uppercase;
       font-size: 16px;
       letter-spacing: .1em; }
     .ftco-navbar-light.scrolled .nav-link {
-      color: #000000 !important; }
+      color: #fff !important; }
       .ftco-navbar-light.scrolled .nav-link.active {
         color: #ffd615 !important; }
     .ftco-navbar-light.scrolled.awake {
@@ -8228,7 +8228,7 @@ h1, h2, h3, h4, h5,
       -o-transition: .3s all ease-out;
       transition: .3s all ease-out; }
     .ftco-navbar-light.scrolled .navbar-brand {
-      color: #000000;
+      color: #fff;
       padding-top: 1rem;
       padding-bottom: 1rem;
       font-size: 24px; }
@@ -8520,7 +8520,7 @@ h1, h2, h3, h4, h5,
   .btn.btn-primary {
     background: #ffd615;
     border: 1px solid #ffd615 !important;
-    color: #fff !important; }
+    color: #000000 !important; }
     .btn.btn-primary:hover {
       border: 1px solid #ffd615;
       background: #ffd615;
@@ -8532,7 +8532,7 @@ h1, h2, h3, h4, h5,
       .btn.btn-primary.btn-outline-primary:hover {
         border: 1px solid transparent !important;
         background: #ffd615 !important;
-        color: #fff !important; }
+        color: #000000 !important; }
   .btn.btn-secondary {
     background: #033fff !important;
     border: 1px solid #033fff !important;
@@ -9005,7 +9005,7 @@ h1, h2, h3, h4, h5,
     .ftco-about-section .one-half.half-text .text-inner h3.heading {
       font-size: 30px;
       margin-bottom: 20px;
-      color: #000000;
+      color: #fff;
       font-weight: 700; }
       .ftco-about-section .one-half.half-text .text-inner h3.heading span {
         color: #ffd615; }
@@ -9246,7 +9246,7 @@ textarea.form-control {
   display: inline-block;
   margin-bottom: 5px;
   text-transform: uppercase;
-  color: rgba(0, 0, 0, 0.3);
+  color: rgba(255, 255, 255, 0.5);
   letter-spacing: 8px;
   font-weight: 600;
   position: relative; }
@@ -9257,7 +9257,7 @@ textarea.form-control {
     content: '';
     width: 150px;
     height: 1px;
-    background: rgba(0, 0, 0, 0.1); }
+    background: rgba(255, 255, 255, 0.1); }
   .heading-section .subheading:before {
     position: absolute;
     top: 49%;
@@ -9265,7 +9265,7 @@ textarea.form-control {
     content: '';
     width: 150px;
     height: 1px;
-    background: rgba(0, 0, 0, 0.1); }
+    background: rgba(255, 255, 255, 0.1); }
   @media (max-width: 767.98px) {
     .heading-section .subheading:after, .heading-section .subheading:before {
       display: none; } }
@@ -9495,13 +9495,13 @@ textarea.form-control {
 .ftco-counter .text strong.number {
   font-weight: 800;
   font-size: 30px;
-  color: #000000;
+  color: #fff;
   font-family: "Open Sans", Arial, sans-serif; }
 
 .ftco-counter .text span {
   display: block;
   font-size: 16px;
-  color: rgba(0, 0, 0, 0.7);
+  color: rgba(255, 255, 255, 0.7);
   margin-bottom: 10px;
   font-family: "Lora", Georgia, serif;
   text-transform: uppercase;
@@ -9521,14 +9521,14 @@ textarea.form-control {
     font-size: 48px; }
 
 .ftco-counter .counter-wrap {
-  border-bottom: 1px solid rgba(0, 0, 0, 0.1); }
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1); }
   @media (max-width: 767.98px) {
     .ftco-counter .counter-wrap {
       margin-bottom: 20px; } }
   @media (min-width: 992px) {
     .ftco-counter .counter-wrap {
-      border-top: 1px solid rgba(0, 0, 0, 0.1);
-      border-left: 1px solid rgba(0, 0, 0, 0.1); } }
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      border-left: 1px solid rgba(255, 255, 255, 0.1); } }
 
 .block-20 {
   overflow: hidden;
@@ -9578,7 +9578,7 @@ textarea.form-control {
       margin-bottom: 16px;
       font-weight: 500; }
       .blog-entry .text .heading a {
-        color: #000000; }
+        color: #fff; }
         .blog-entry .text .heading a:hover, .blog-entry .text .heading a:focus, .blog-entry .text .heading a:active {
           color: #ffd615; }
   .blog-entry .meta {
@@ -9694,7 +9694,7 @@ textarea.form-control {
     font-size: 18px;
     font-weight: 300; }
     .block-21 .text .heading a {
-      color: #000000; }
+      color: #fff; }
       .block-21 .text .heading a:hover, .block-21 .text .heading a:active, .block-21 .text .heading a:focus {
         color: #ffd615; }
   .block-21 .text .meta > div {
@@ -9822,14 +9822,14 @@ textarea.form-control {
       padding-bottom: 0; }
     .categories li a, .sidelink li a {
       display: block;
-      color: #1a1a1a; }
+      color: #fff; }
       .categories li a span, .sidelink li a span {
         position: absolute;
         right: 0;
         top: 0;
         color: #ccc; }
     .categories li.active a, .sidelink li.active a {
-      color: #000000;
+      color: #fff;
       font-style: italic; }
 
 #ftco-loader {
