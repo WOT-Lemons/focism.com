@@ -8037,12 +8037,16 @@ h1, h2, h3, h4, h5,
   @media (max-width: 991.98px) {
     .ftco-navbar-light {
       background: #000000 !important;
-      position: relative;
       top: 0;
       padding-top: 0;
       padding-bottom: 0;
       padding-left: 15px;
-      padding-right: 15px; } }
+      padding-right: 15px; }
+      .ftco-navbar-light + section {
+        margin-top: 70px; } }
+  .ftco-navbar-light .collapsing {
+    /* Bootstrap ignores a close request while the menu is sliding, so do not slide. */
+    transition: none; }
   .ftco-navbar-light .container {
     width: 1110px;
     margin: 0 auto;
@@ -8055,7 +8059,10 @@ h1, h2, h3, h4, h5,
       color: #000000 !important; }
     @media (max-width: 991.98px) {
       .ftco-navbar-light .navbar-brand {
-        color: #fff; } }
+        color: #fff;
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+        font-size: 24px; } }
   @media (max-width: 991.98px) {
     .ftco-navbar-light .navbar-nav {
       padding-bottom: 20px;

@@ -22,7 +22,7 @@
     
     <link rel="stylesheet" href="css/flaticon.css">
     <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
   </head>
   <body data-spy="scroll" data-target="#ftco-nav .nav-item:not(.external)" data-offset="300">
 	  
@@ -37,7 +37,7 @@
 	      <div class="collapse navbar-collapse" id="ftco-nav">
 	        <ul class="navbar-nav nav ml-auto">
 	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#scripture-section" class="nav-link"><span>Scriptures</span></a></li>
+	          <li class="nav-item"><a href="#bible" class="nav-link"><span>Scriptures</span></a></li>
 	          <li class="nav-item external"><a href="https://docs.focism.com" class="nav-link"><span>Documentation</span></a></li>
 	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
 	          <li class="nav-item"><a href="#services-section" class="nav-link"><span>Services</span></a></li>
@@ -57,7 +57,7 @@
 	          		</div>
 					<h1 class="mb-4">Jesus did not speak of his own <span>accord</span>. He spoke of his <span>2001 Ford Focus ZX3</span>.</h1>
 					<p>You should too, for it is the word of the lord.</p>
-		            <p><a href="#scripture-section" class="btn btn-primary py-2 px-4">Read the sacred texts</a></p>
+		            <p><a href="#bible" class="btn btn-primary py-2 px-4">Read the sacred texts</a></p>
 	            </div>
 	          </div>
 	        </div>
@@ -154,7 +154,7 @@
     	</div>
     </section>
 		
-		<section class="ftco-section" id="scripture-section">
+		<section class="ftco-section" id="bible">
 			<div class="container">
 				<div class="row justify-content-center pb-4">
 					<div class="col-md-12 heading-section text-center ftco-animate">
@@ -166,7 +166,7 @@
 			</div>
 			<div class="container">
 				<div class="row">
-					<nav class="col-md-3 d-none d-md-block" style="height:85vh; overflow-y:auto;" aria-label="Books of the Bible">
+					<nav class="col-md-3 d-none d-lg-block" style="height:85vh; overflow-y:auto;" aria-label="Books of the Bible">
 						<p class="small mb-2 pb-1" style="position:sticky; top:0; background:#fff;"><strong>Table of Contents</strong><br>click to jump</p>
 						<ul class="list-unstyled">
 							<li><a href="scripture/bible.pdf#toolbar=0&amp;navpanes=0&amp;view=Fit&amp;page=5" target="scripture" class="text-dark">Ignition</a></li>
@@ -245,7 +245,7 @@
 							<li><a href="scripture/bible.pdf#toolbar=0&amp;navpanes=0&amp;view=Fit&amp;page=6578" target="scripture" class="text-dark">The Reunion</a></li>
 						</ul>
 					</nav>
-					<div class="col-md-9">
+					<div class="col-md-9 d-none d-lg-block">
 						<iframe name="scripture" data-src="scripture/bible.pdf#toolbar=0&amp;navpanes=0&amp;view=Fit&amp;page=1" style="border:none; display:block; height:85vh;" width="100%" title="The Holy Bible of Focism"></iframe>
 					</div>
 				</div>
@@ -400,7 +400,7 @@
   <script src="js/aos.js"></script>
   <script src="js/jquery.animateNumber.min.js"></script>
   <script src="js/scrollax.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="js/main.js?v=2"></script>
   <script>
     // Browsers fetch the whole 20 MB PDF even with loading="lazy", so load it only when scrolled into view.
     new IntersectionObserver(function (entries, observer) {
@@ -410,7 +410,7 @@
     }).observe($('iframe[name=scripture]')[0]);
     // Chrome ignores a page change in a PDF that is already open, so blank the frame first.
     // Keep the same frame: Firefox restores frames by position and could put the Bible in another one.
-    $('#scripture-section nav a').on('click', function (event) {
+    $('#bible nav a').on('click', function (event) {
       if (event.metaKey || event.ctrlKey || event.shiftKey) return;
       event.preventDefault();
       var frame = $('iframe[name=scripture]')[0], url = this.href;

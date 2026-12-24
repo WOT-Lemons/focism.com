@@ -70,6 +70,7 @@
 	    event.preventDefault();
 
 	    var href = $.attr(this, 'href');
+	    $('#ftco-nav').collapse('hide');
 
 	    $('html, body').animate({
 	        scrollTop: $($.attr(this, 'href')).offset().top - 70

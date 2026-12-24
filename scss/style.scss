@@ -79,12 +79,18 @@ h1, h2, h3, h4, h5,
 	// padding-top: 30px;
 	@include media-breakpoint-down(md) {
 		background: $black!important;
-		position: relative;
 		top: 0;
 		padding-top: 0;
 		padding-bottom: 0;
 		padding-left: 15px;
 		padding-right: 15px;
+		+ section {
+			margin-top: 70px;
+		}
+	}
+	.collapsing {
+		/* Bootstrap ignores a close request while the menu is sliding, so do not slide. */
+		transition: none;
 	}
 	.container{
 		width: 1110px;
@@ -103,6 +109,9 @@ h1, h2, h3, h4, h5,
 		}
 		@include media-breakpoint-down(md){
 			color: $white;
+			padding-top: 1rem;
+			padding-bottom: 1rem;
+			font-size: 24px;
 		}
 	}
 	
