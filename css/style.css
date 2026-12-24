@@ -8044,6 +8044,9 @@ h1, h2, h3, h4, h5,
       padding-right: 15px; }
       .ftco-navbar-light + section {
         margin-top: 70px; } }
+  .ftco-navbar-light .collapsing {
+    /* Bootstrap ignores a close request while the menu is sliding, so do not slide. */
+    transition: none; }
   .ftco-navbar-light .container {
     width: 1110px;
     margin: 0 auto;

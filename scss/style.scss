@@ -88,6 +88,10 @@ h1, h2, h3, h4, h5,
 			margin-top: 70px;
 		}
 	}
+	.collapsing {
+		/* Bootstrap ignores a close request while the menu is sliding, so do not slide. */
+		transition: none;
+	}
 	.container{
 		width: 1110px;
 		margin: 0 auto;
